@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/AppFinlio/.github-private/blob/main/docs/security.md
+    about: Never in an issue. Tell the owner privately, as the security policy explains.
+  - name: How we work
+    url: https://github.com/AppFinlio/.github-private/blob/main/docs/how-we-work.md
+    about: Branches, checks, commit messages and releases.

@@ -1,0 +1,22 @@
+name: Feature request
+description: Something new, or a better way to do something.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What's hard or missing today, for the person using Finlio?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Sketches, examples or links
