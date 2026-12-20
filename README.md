@@ -1,14 +1,18 @@
 <div align="center">
 
-<img src="public/finlio-logo.png" alt="" width="96">
+<img src="public/finlio-logo.png" alt="" width="88">
 
-# Finlio website
+# Finlio Website
 
-**Talk to your money.** The landing website for Finlio, the personal finance app for iPhone and Android.
+**The first place people meet Finlio.**
 
 </div>
 
-## Pages
+<br>
+
+## What it is
+
+The public face of Finlio: what it does, what it costs, what's new, and the promises it makes. Every page is static and fast.
 
 | Page | Address |
 |---|---|
@@ -17,8 +21,10 @@
 | Changelog | `/changelog` |
 | MCP: Finlio in ChatGPT, Claude, Gemini and Grok | `/mcp` |
 | Join the team | `/join` |
-| Log in, sign up | `/login`, `/signup` (designs only: they send nothing) |
+| Log in, sign up | `/login`, `/signup`. Designs only: they send nothing |
 | Privacy, terms, refunds | `/privacy`, `/terms`, `/refunds` |
+
+<br>
 
 ## Run it
 
@@ -33,14 +39,32 @@ Open [localhost:3000](http://localhost:3000).
 
 | Command | Does |
 |---|---|
-| `npm run dev` | Starts the site while you work (Turbopack) |
+| `npm run dev` | Starts the site while you work |
 | `npm run lint` | Checks the code |
 | `npm run build` | Makes a production build |
 | `npm run start` | Serves that build |
 
-## Things to fill in
+<br>
 
-The site works as it is, and these switch parts of it on:
+## How it's built
+
+Next.js 16 and React 19, with Tailwind CSS 4, Motion and Lucide icons.
+
+```text
+src/app/(site)/        The pages, with their layout and styles
+src/components/mk/     The landing page's sections
+src/components/site/   Nav, footer, sign-in form, cookie bar, legal page
+src/lib/               Prices, changelog, legal facts, store links and other settings
+public/                Logo, app screenshots and AI logos
+```
+
+Content lives in `src/lib`, so most changes are a line in one file: prices in `plans.ts`, a new release at the top of `changelog.ts`.
+
+<br>
+
+## Settings
+
+The site works as it is. These switch parts of it on.
 
 | To | Edit | Until then |
 |---|---|---|
@@ -49,11 +73,7 @@ The site works as it is, and these switch parts of it on:
 | Finish the legal pages | `LEGAL` in `src/lib/legal.ts`: who runs Finlio, a contact email, the courts, the start date | Privacy, terms and refunds say they're drafts |
 | Receive job applications | `HIRING_EMAIL` in `src/lib/team.ts` | The join form thanks people without sending anything |
 
-Change prices in `src/lib/plans.ts`, and add changelog entries at the top of `src/lib/changelog.ts`.
-
-## Built with
-
-Next.js 16, React 19, Tailwind CSS 4, Motion and Lucide icons.
+<br>
 
 ## Licence
 
