@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Report a security problem
-    url: https://github.com/AppFinlio/Finlio.docs/blob/main/content/guides/security.md
+    url: https://finliodocs.netlify.app/guides/security.html
     about: Never in an issue. Tell the owner privately, as the security policy explains.
   - name: How we work
-    url: https://github.com/AppFinlio/Finlio.docs/blob/main/content/guides/how-we-work.md
+    url: https://finliodocs.netlify.app/guides/how-we-work.html
     about: Branches, checks, commit messages and releases.
