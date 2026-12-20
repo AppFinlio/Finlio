@@ -1,0 +1,38 @@
+# Security updates only: when a package Finlio uses has a known vulnerability, Dependabot opens a pull request
+# with the first fixed version. `open-pull-requests-limit: 0` turns off routine version bumps.
+# Also switch on Dependabot alerts and security updates in the repo's settings.
+
+version: 2
+
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "09:00"
+      timezone: Asia/Kolkata
+    open-pull-requests-limit: 0
+    commit-message:
+      prefix: fix
+      include: scope
+    groups:
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "09:00"
+      timezone: Asia/Kolkata
+    open-pull-requests-limit: 0
+    commit-message:
+      prefix: ci
+      include: scope
+    groups:
+      actions-security:
+        applies-to: security-updates
+        patterns: ["*"]
